@@ -32,16 +32,6 @@ return {
   -- disable trouble
   { "folke/trouble.nvim", enabled = false },
 
-  -- override nvim-cmp and add cmp-emoji
-  {
-    "hrsh7th/nvim-cmp",
-    dependencies = { "hrsh7th/cmp-emoji" },
-    ---@param opts cmp.ConfigSchema
-    opts = function(_, opts)
-      table.insert(opts.sources, { name = "emoji" })
-    end,
-  },
-
   -- change some telescope options and a keymap to browse plugin files
   {
     "nvim-telescope/telescope.nvim",
@@ -70,8 +60,8 @@ return {
     "neovim/nvim-lspconfig",
     ---@class PluginLspOpts
     opts = {
-      ---@type lspconfig.options
-      servers = {
+      --@type lspconfig.options
+      functionervers = {
         -- pyright will be automatically installed with mason and loaded with lspconfig
         pyright = {},
       },
@@ -162,5 +152,8 @@ return {
         "flake8",
       },
     },
+  },
+  {
+    { "saghen/blink.cmp", enabled = false },
   },
 }
