@@ -11,3 +11,4 @@ end
 vim.keymap.set("n", "<C-S-R>", ":lua _G.RunPythonInSplit()<CR>", { noremap = true })
 vim.keymap.set("t", "<Esc>", [[<C-\><C-n>:q!<CR>]], { noremap = true })
 vim.api.nvim_set_keymap("n", "<leader>q", ":q!<CR>", { noremap = true, silent = true })
+vim.opt.wrap = true
